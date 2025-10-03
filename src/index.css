@@ -1,0 +1,107 @@
+:root {
+  color-scheme: light;
+  background: #f4f6f8;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+}
+
+#root > div {
+  max-width: 720px;
+  margin: 32px auto;
+  background: #ffffff;
+  border: 1px solid #e6e8eb;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+}
+
+#root > div > h1 {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: #0f172a;
+}
+
+#root > div > input {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  transition: box-shadow .15s ease, border-color .15s ease;
+  box-sizing: border-box;
+}
+
+#root > div > input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59,130,246,.15);
+}
+
+#root > div > div {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0 16px;
+}
+
+#root > div > div > button {
+  height: 40px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform .05s ease, filter .15s ease, opacity .15s ease;
+}
+
+#root > div > div > button:active {
+  transform: translateY(1px);
+}
+
+#root > div > div > button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+#root > div > div > button:first-of-type {
+  background: #047e1a;
+  color: #fff;
+}
+
+#root > div > div > button:first-of-type:hover:not(:disabled) {
+  filter: brightness(.95);
+}
+
+#root > div > div > button:last-of-type {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+#root > div > p {
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: .95rem;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
+
+#root > div > ul {
+  list-style: none;
+  margin: 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  color: #1f2937;
+}
+
+#root > div > ul > li {
+  margin: 6px 0;
+}
